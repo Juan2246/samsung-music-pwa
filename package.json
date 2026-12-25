@@ -6,15 +6,16 @@
     "dev": "next dev",
     "build": "next build --webpack",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "@breezystack/lamejs": "^1.2.7",
     "@ducanh2912/next-pwa": "^10.2.9",
     "browser-id3-writer": "^4.4.0",
-    "next": "^16.3.8",
+    "next": "^16.5.3",
     "p-limit": "^7.3.0",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "spotify-url-info": "^3.3.0",
@@ -25,11 +26,11 @@
   "devDependencies": {
     "autoprefixer": "^10.4.17",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.3.8",
+    "eslint-config-next": "^16.5.3",
     "postcss": "^8.4.35",
     "tailwindcss": "^3.4.1"
   },
   "overrides": {
-    "serialize-javascript": "^7.0.5"
+    "serialize-javascript": "^7.1.3"
   }
 }

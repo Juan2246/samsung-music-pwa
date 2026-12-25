@@ -154,6 +154,7 @@ npm start
 
 # Lint
 npm run lint
+npm test                     # comprueba la lista de dominios y los textos de entrada
 ```
 
 El build de producción usa `--webpack` a propósito: `@ducanh2912/next-pwa` es un plugin de webpack y con Turbopack (el modo por defecto de Next 16) el build pasa, pero sin service worker.
